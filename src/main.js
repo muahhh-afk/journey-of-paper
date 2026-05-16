@@ -8,35 +8,35 @@ const figureData = [
     name: "蔡伦  Cai Lun",
     title: "HAN DYNASTY COURT OFFICIAL",
     dates: "c. 50 – 121 CE",
-    portraitUrl: "/portraits/CaiLun.png",
+    portraitUrl: "./portraits/CaiLun.png",
     story: `Born in Guiyang (modern Hunan), Cai Lun rose through palace service to oversee the imperial workshops under Emperor He. In 105 CE he presented the emperor with a refined process—mixing mulberry bark, hemp, rags, and fishing nets—creating paper far cheaper than silk or bamboo. Emperor He was so pleased he granted Cai Lun noble rank; the material was called "Marquis Cai's Paper" (蔡侯紙). Yet palace intrigue proved fatal. Implicated in a plot surrounding Empress Deng, he was ordered to stand trial in 121 CE. Unwilling to face humiliation, Cai Lun bathed, dressed in his finest robes, and drank poison. His invention, however, survived two thousand years.`
   },
   {
     name: "杜环  Du Huan",
     title: "TANG SOLDIER · WITNESS OF THE SILK ROAD",
     dates: "Captured 751 CE · Returned 762 CE",
-    portraitUrl: "/portraits/DuHuan.png",
+    portraitUrl: "./portraits/DuHuan.png",
     story: `Du Huan (杜环) was a Tang Dynasty soldier captured by Abbasid forces at the Battle of Talas in 751 CE. Unlike most prisoners who vanished into history, Du Huan spent twelve years traversing the Islamic world—reaching as far as the Byzantine frontier and possibly East Africa. Upon finally returning to China by sea in 762 CE, he wrote the Jingxingji (经行记, "Record of Travels"), a remarkable eyewitness account of the lands, peoples, customs, and technologies he encountered. He recorded seeing Chinese papermakers, weavers, and goldsmiths working in Kufa and Samarkand—coerced craftsmen who unwittingly became vectors of civilisational transmission. Du Huan is one of the very few named survivors of Talas whose story endured.`
   },
   {
     name: "ابن النديم  Ibn al-Nadim",
     title: "BIBLIOGRAPHER OF BAGHDAD",
     dates: "c. 932 – 990 CE",
-    portraitUrl: "/portraits/IbnAlNadim.png",
+    portraitUrl: "./portraits/IbnAlNadim.png",
     story: `The son of a Baghdad bookseller, Muhammad ibn Ishaq al-Nadim grew up in a city where paper had become as common as bread. In 988 CE he completed the Fihrist (الفهرست — "The Index"), a catalogue of every Arabic book he could find or learn of: Quranic sciences, philosophy, mathematics, magic, alchemy, and more. The Fihrist survives today as a priceless window into the intellectual life of the Islamic Golden Age. Without cheap paper, the House of Wisdom's vast translation movement—preserving Greek, Persian, and Sanskrit texts—would have been economically impossible. Ibn al-Nadim's catalogue is itself the proof of paper's civilisational power.`
   },
   {
     name: "Johannes Gutenberg",
     title: "GOLDSMITH & PRINTER, MAINZ",
     dates: "c. 1400 – 1468 CE",
-    portraitUrl: "/portraits/Gutenberg.png",
+    portraitUrl: "./portraits/Gutenberg.png",
     story: `A goldsmith's training gave Johannes Gutenberg the metallurgical skill to create durable, reusable type cast from a precise alloy of lead, tin, and antimony. Working in secrecy in Strasbourg around 1440, he combined oil-based ink with a modified screw press to build the first practical movable-type printing system in Europe. By 1455 his Mainz workshop had produced ~180 copies of the 42-line Bible—the first mass-produced book in the West. A single press could print 3,600 pages per day versus a scribe's one or two. Though he lost his equipment to financier Johann Fust in a lawsuit, Gutenberg's press made paper's latent potential fully realisable. The Reformation, the Scientific Revolution, and the newspaper all follow directly from that workshop.`
   },
   {
     name: "Tim Berners-Lee",
     title: "COMPUTER SCIENTIST, CERN",
     dates: "b. 1955, London",
-    portraitUrl: "/portraits/TimBL.png",
+    portraitUrl: "./portraits/TimBL.png",
     objectPosition: "82% top",
     story: `An Oxford physics graduate working at CERN in Geneva, Tim Berners-Lee submitted a proposal in March 1989 titled "Information Management: A Proposal." His manager wrote "Vague but exciting" on the cover and handed it back. Undeterred, Berners-Lee built three interlocking technologies—HTML, HTTP, and URLs—and on 20 December 1990 launched the world's first website from a NeXT workstation. His most consequential decision was refusing to patent the technology. "Had it been proprietary, it would probably not have taken off." Like Cai Lun 1,900 years before him, Berners-Lee understood that knowledge infrastructure must be open to reshape civilisation. He was knighted in 2004.`
   }
