@@ -37,6 +37,7 @@ const figureData = [
     title: "COMPUTER SCIENTIST, CERN",
     dates: "b. 1955, London",
     portraitUrl: "/portraits/TimBL.png",
+    objectPosition: "82% top",
     story: `An Oxford physics graduate working at CERN in Geneva, Tim Berners-Lee submitted a proposal in March 1989 titled "Information Management: A Proposal." His manager wrote "Vague but exciting" on the cover and handed it back. Undeterred, Berners-Lee built three interlocking technologies—HTML, HTTP, and URLs—and on 20 December 1990 launched the world's first website from a NeXT workstation. His most consequential decision was refusing to patent the technology. "Had it been proprietary, it would probably not have taken off." Like Cai Lun 1,900 years before him, Berners-Lee understood that knowledge infrastructure must be open to reshape civilisation. He was knighted in 2004.`
   }
 ];
@@ -570,10 +571,13 @@ class GlobeScene {
 
     // Portrait
     const wrap = document.getElementById('figure-portrait-wrap');
-    wrap.innerHTML = `<img class="figure-portrait-img"
-      src="${fig.portraitUrl}"
-      onerror="this.style.display='none'"
-    >`;
+    const img = document.createElement('img');
+    img.className = 'figure-portrait-img';
+    img.src = fig.portraitUrl;
+    if (fig.objectPosition) img.style.objectPosition = fig.objectPosition;
+    img.onerror = () => img.style.display = 'none';
+    wrap.innerHTML = '';
+    wrap.appendChild(img);
 
     document.getElementById('figure-name-h').textContent = fig.name;
     document.getElementById('figure-role-p').textContent = fig.title;
