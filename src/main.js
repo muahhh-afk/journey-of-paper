@@ -23,6 +23,7 @@ const figureData = [
     title: "BIBLIOGRAPHER OF BAGHDAD",
     dates: "c. 932 – 990 CE",
     portraitUrl: "./portraits/IbnAlNadim.png",
+    objectPosition: "center 60%",
     story: `The son of a Baghdad bookseller, Muhammad ibn Ishaq al-Nadim grew up in a city where paper had become as common as bread. In 988 CE he completed the Fihrist (الفهرست — "The Index"), a catalogue of every Arabic book he could find or learn of: Quranic sciences, philosophy, mathematics, magic, alchemy, and more. The Fihrist survives today as a priceless window into the intellectual life of the Islamic Golden Age. Without cheap paper, the House of Wisdom's vast translation movement—preserving Greek, Persian, and Sanskrit texts—would have been economically impossible. Ibn al-Nadim's catalogue is itself the proof of paper's civilisational power.`
   },
   {
