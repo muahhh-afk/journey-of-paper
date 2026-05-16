@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Journey of Paper — Time Globe</title>
+</head>
+
+<body>
+
+  <!-- ── SPLASH / INTRO SCREEN ── -->
+  <div id="splash-screen">
+    <canvas id="splash-stars-canvas"></canvas>
+    <div class="splash-content">
+      <div class="splash-divider-top"></div>
+      <h1 class="splash-title">
+        <span class="splash-title-line1">THE JOURNEY</span>
+        <span class="splash-title-line2">OF PAPER</span>
+      </h1>
+      <div class="splash-ornament">
+        <span class="splash-orn-line"></span>
+        <span class="splash-orn-diamond">◆</span>
+        <span class="splash-orn-line"></span>
+      </div>
+      <p class="splash-desc">
+        From Han Dynasty China to the Digital Age —<br>
+        trace how a single invention reshaped five civilizations
+      </p>
+      <button id="splash-btn" class="splash-button">
+        <span class="splash-btn-text">BEGIN THE JOURNEY</span>
+        <span class="splash-btn-arrow">→</span>
+      </button>
+      <p class="splash-credit">5 Stages &nbsp;·&nbsp; 2000 Years</p>
+    </div>
+  </div>
+
+  <div id="globe-container"></div>
+
+  <!-- All node labels rendered as HTML overlays on the globe -->
+  <div id="globe-node-labels"></div>
+
+  <div id="ui-layer">
+
+    <button id="return-btn" title="Back to Menu">&#8592; MENU</button>
+
+    <div id="right-column">
+      <div class="stage-indicator">
+        <span class="stage-word">STAGE</span>
+        <div class="stage-nums">
+          <span id="current-stage">01</span>
+          <span class="stage-sep">/</span>
+          <span class="stage-total">05</span>
+        </div>
+      </div>
+
+      <div id="event-panel" class="event-panel enter">
+        <!-- Corner ornaments -->
+        <span class="corner-orn tl"></span>
+        <span class="corner-orn tr"></span>
+        <span class="corner-orn bl"></span>
+        <span class="corner-orn br"></span>
+
+        <div class="event-panel-content">
+          <h2 id="stage-title" class="event-title">China: Invention</h2>
+          <div class="event-divider"></div>
+
+          <div class="event-period-wrap">
+            <div class="period-badge">
+              <svg class="period-cal-icon" viewBox="0 0 18 18" fill="none">
+                <rect x="1" y="3" width="16" height="13" rx="2" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="1" y1="7" x2="17" y2="7" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="5" y1="1" x2="5" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                <line x1="13" y1="1" x2="13" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                <rect x="4" y="10" width="2.5" height="2" rx="0.4" fill="currentColor" opacity="0.6"/>
+                <rect x="7.8" y="10" width="2.5" height="2" rx="0.4" fill="currentColor" opacity="0.6"/>
+                <rect x="11.5" y="10" width="2.5" height="2" rx="0.4" fill="currentColor" opacity="0.6"/>
+              </svg>
+              <span id="stage-period">1st Century CE</span>
+            </div>
+          </div>
+
+          <p id="stage-desc" class="event-description">
+            In 1st Century CE China, during the Eastern Han Dynasty, Cai Lun perfected papermaking.
+          </p>
+
+          <button id="open-explore-btn" class="explore-button">
+            EXPLORE MORE &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer id="bottom-nav">
+      <button id="prev-btn" class="nav-button">&#9664;</button>
+
+      <div id="timeline-track">
+        <div class="timeline-line"></div>
+        <div class="dots-container">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <div class="timeline-text">&#9135; THE JOURNEY OF PAPER &#9135;</div>
+      </div>
+
+      <button id="next-btn" class="nav-button">&#9654;</button>
+    </footer>
+  </div>
+
+  <!-- Explore Modal -->
+  <div id="explore-modal" class="hidden">
+    <div class="modal-overlay"></div>
+    <div class="modal-content" id="modal-content">
+      <span class="corner-orn tl"></span>
+      <span class="corner-orn tr"></span>
+      <span class="corner-orn bl"></span>
+      <span class="corner-orn br"></span>
+
+      <!-- LEFT: main historical info -->
+      <div class="modal-left" id="modal-left">
+        <button id="close-modal-btn">&times;</button>
+        <h2 id="modal-title" class="event-title"></h2>
+        <div class="modal-period-wrap">
+          <div class="period-badge" id="modal-period"></div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section">
+            <h3 class="modal-section-title">Historical Evidence</h3>
+            <p id="modal-evidence" class="event-description"></p>
+          </div>
+          <div class="modal-section">
+            <h3 class="modal-section-title">Technology Shift</h3>
+            <p id="modal-tech" class="event-description"></p>
+          </div>
+          <div class="modal-section">
+            <h3 class="modal-section-title">Civilizational Meaning</h3>
+            <p id="modal-meaning" class="event-description"></p>
+          </div>
+        </div>
+        <!-- Figure trigger -->
+        <div class="figure-teaser">
+          <div class="figure-teaser-line"></div>
+          <button id="figure-trigger-btn" class="figure-trigger-btn">
+            KEY FIGURE &nbsp;—&nbsp; <span class="figure-name-link" id="modal-figure-name"></span>
+            <span class="figure-trigger-arrow">→</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- RIGHT: character panel (slides in) -->
+      <div class="modal-figure-panel" id="modal-figure-panel">
+        <div class="modal-figure-inner">
+          <button id="figure-back-btn" class="figure-back-btn">&#8592; Back</button>
+          <div id="figure-portrait-wrap" class="figure-portrait-wrap"></div>
+          <h3 id="figure-name-h" class="figure-name-h"></h3>
+          <p id="figure-role-p" class="figure-role-p"></p>
+          <p id="figure-dates-p" class="figure-dates-p"></p>
+          <div class="figure-story-divider"></div>
+          <p id="figure-story-p" class="figure-story-p"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
