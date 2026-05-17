@@ -89,7 +89,7 @@ canvas { display: block; background: #060912; }
 .splash-title-line1 {
   font-family: 'Cinzel', serif;
   font-size: clamp(52px, 8vw, 96px);
-  font-weight: 400;
+  font-weight: 700;
   color: #D4AF37;
   letter-spacing: 10px;
   text-shadow:

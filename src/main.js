@@ -132,7 +132,7 @@ class GlobeScene {
     this.renderer.setClearColor(0x060912, 1);
     this.container.appendChild(this.renderer.domElement);
 
-    this.camera.position.set(0, 200, 1400);
+    this.camera.position.set(0, 420, 1400);
     this.camera.setViewOffset(
       window.innerWidth, window.innerHeight,
       window.innerWidth * 0.20, 0,
